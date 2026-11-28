@@ -1,0 +1,15 @@
+dist
+*.log
+.DS_Store
+node_modules
+.inspect
+.cache
+*.bun-build
+.env
+.env.*
+*.swp
+*.swo
+*~
+.idea
+qa/screenshots
+qa/grok-bot-export.md

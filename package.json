@@ -1,0 +1,16 @@
+{
+  "name": "voidpp-grok-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "description": "Void++ features reimplemented as Better Grok Bot plugins for Grok Bot.app",
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "test": "bun test sdk/chat-activity.test.ts plugins/vpp-complete-toast/runtime.test.ts plugins/vpp-response-notification/runtime.test.ts"
+  },
+  "devDependencies": {
+    "@happy-dom/global-registrator": "^21.0.4",
+    "@types/bun": "^1.4.5"
+  }
+}
